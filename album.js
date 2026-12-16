@@ -63,7 +63,7 @@ window.ALBUM = {
     {
       title: 'Gaze',
       artist: '김지나',
-      audio: 'audio/12.wav'
+      audio: 'audio/12.flac'
     },
     {
       title: 'SWEET DREAM [SECRET]',
