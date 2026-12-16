@@ -60,5 +60,15 @@ window.ALBUM = {
       artist: '최성빈',
       audio: 'audio/10.mp3'
     },
+    {
+      title: 'Gaze',
+      artist: '김지나',
+      audio: 'audio/12.wav'
+    },
+    {
+      title: 'SWEET DREAM [SECRET]',
+      artist: '표은찬',
+      audio: 'audio/13.wav'
+    },
   ],
 };
