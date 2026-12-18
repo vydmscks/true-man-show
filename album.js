@@ -61,12 +61,12 @@ window.ALBUM = {
       audio: 'audio/10.mp3'
     },
     {
-      title: 'Gaze',
+      title: '[SECRET] Gaze',
       artist: '김지나',
       audio: 'audio/12.flac'
     },
     {
-      title: 'SWEET DREAM [SECRET]',
+      title: '[SECRET] SWEET DREAM',
       artist: '표은찬',
       audio: 'audio/13.wav'
     },
