@@ -49,6 +49,11 @@ window.ALBUM = {
       highlight: '항상 그대로 영원한 이름이 차오를 거야'
     },
     {
+      title: '아르페지오 (inst.)',
+      artist: '정우성',
+      audio: 'audio/08.flac'
+    },
+    {
       title: 'Nevermind (feat. 이건우)',
       artist: '황병록',
       audio: 'audio/09.mp3',
