@@ -35,7 +35,7 @@ window.ALBUM = {
       highlight: '우리 서로 말은 안해도\n눈이 마주치면 웃잖아'
     },
     {
-      title: 'Dial-Log (Feat. 황병록, 유정훈)',
+      title: 'Dial-Log (feat. 황병록, 유정훈)',
       artist: '표은찬',
       audio: 'audio/06.flac',
       lyrics: 'lyrics/06.txt',
@@ -49,7 +49,7 @@ window.ALBUM = {
       highlight: '항상 그대로 영원한 이름이 차오를 거야'
     },
     {
-      title: '아르페지오 (inst.)',
+      title: 'Arpeggio (inst.)',
       artist: '정우성',
       audio: 'audio/08.flac'
     },
@@ -66,7 +66,7 @@ window.ALBUM = {
       audio: 'audio/10.mp3'
     },
     {
-      title: '[SECRET] Gaze',
+      title: '[SECRET] 그랬었지',
       artist: '김지나',
       audio: 'audio/12.flac'
     },
