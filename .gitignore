@@ -1,4 +1,4 @@
 # Previous local test configuration is retained on disk, never loaded or published.
 album.local.js
 
-/audio/12.wav
+/audio_original/
