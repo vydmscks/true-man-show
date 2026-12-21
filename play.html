@@ -5,13 +5,6 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#111318"><meta name="description" content="TTL의 앨범 True Man Show"><title>True Man Show — TTL</title><link rel="icon" href="assets/cover.png"><script>document.write('<link rel="stylesheet" href="style.css?v=' + window.assetVersion + '">');</script>
 </head>
 <body>
-<div id="notice" class="nfc-notice"><strong>True Man Show</strong><p>NFC 태그를 통해 접속해주세요.</p></div>
-<style>
-.nfc-notice { display:grid; place-content:center; text-align:center; height:100dvh; padding:24px; }
-.nfc-notice strong { font-size:26px; }
-.nfc-notice p { color:#cbd8ee; font-size:15px; }
-</style>
-<template id="album-view">
 <div class="background" aria-hidden="true"></div>
 <div class="intro-screen" id="opening" aria-hidden="true"><div><h1>True Man Show</h1></div></div>
 <main class="player">
@@ -22,19 +15,12 @@
 <div class="library"><div class="tabs" role="tablist"><button class="tab active" id="tracks-tab" role="tab" aria-selected="true">트랙</button><button class="tab" id="lyrics-tab" role="tab" aria-selected="false">가사</button></div><div id="list" class="list"></div><div id="lyrics" class="lyrics" hidden></div></div>
 </main>
 <dialog id="intro-dialog"><button id="close-dialog" aria-label="닫기">×</button><p id="intro-text"></p></dialog>
-</template>
 <script>
-let admitted = location.protocol === 'file:';
-try { admitted ||= sessionStorage.getItem('true-man-show:entry') === '1'; } catch {}
-if (admitted) {
-  document.getElementById('notice').remove();
-  document.body.append(document.getElementById('album-view').content);
   for (const file of ['album.js', 'lyrics.js', 'app.js']) {
     const script = document.createElement('script');
     script.async = false;
     script.src = file + '?v=' + window.assetVersion;
     document.body.append(script);
   }
-}
 </script>
 </body></html>

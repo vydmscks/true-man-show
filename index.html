@@ -10,11 +10,6 @@
 <body>
 <noscript>앨범을 열려면 자바스크립트를 켜주세요.</noscript>
 <script>
-try {
-  if (location.protocol !== 'file:') sessionStorage.setItem('true-man-show:entry', '1');
-  location.replace('play.html');
-} catch {
-  document.body.textContent = '브라우저에서 사이트 데이터 저장을 허용한 뒤 NFC 태그를 다시 찍어주세요.';
-}
+location.replace('play.html');
 </script>
 </body></html>
